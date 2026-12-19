@@ -13,7 +13,7 @@ public class g3 {
 	
 	public void displayPropertyDetails() {
 		
-		System.out.println("Property Type : "+propertyType);
+		System.out.println("Property Type : "+propertyType+"Down Payment : "+downPayment);
 		System.out.println("Down Payment : "+downPayment);
 	}
 }
