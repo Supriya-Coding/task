@@ -9,6 +9,7 @@ public class g2 {
 	
 	public void displayPropertyDetails() {
 		System.out.println("Property Address : "+propertyAddress);
+		System.out.println("Hii");
 		
 	}
 }
